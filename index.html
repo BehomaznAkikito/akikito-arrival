@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Arrival guide for Akikito apt. guests: choose your station exit or taxi option and reach the shared building entrance on the 3rd floor.">
+<title>Akikito apt. Arrival Guide</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<header class="page-header">
+  <h1>Akikito apt. Arrival Guide</h1>
+  <p class="lead">Choose the route that best suits your luggage. This guide will take you to the shared building entrance on the 3rd&nbsp;floor.</p>
+</header>
+
+<main>
+
+  <!-- 2. Important building notice -->
+  <section class="card card-notice" aria-labelledby="no-elevator-heading">
+    <h2 id="no-elevator-heading"><span class="icon" aria-hidden="true">&#9888;&#65039;</span> Important: the building has no passenger elevator</h2>
+    <p>All guests must use the outdoor stairs to reach the shared building entrance on the 3rd floor. A host-assisted cargo lift is available for luggage only. <strong>Never ride on or operate the cargo lift yourself.</strong></p>
+  </section>
+
+  <!-- 3. Choose your route -->
+  <section aria-labelledby="routes-heading">
+    <h2 id="routes-heading">Choose your route</h2>
+
+    <details class="route-card">
+      <summary>
+        <span class="route-title">&#129523; I have large luggage</span>
+        <span class="badge">Taxi recommended</span>
+        <span class="chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="route-body">
+        <p>We recommend taking a taxi instead of walking with large or heavy luggage.</p>
+        <p>From <strong>Hiroo Station</strong>, use the Nishiazabu Gate and follow signs for the Exit&nbsp;4/5 side, where elevator access is available. Hiroo has no dedicated taxi stand — simply hail a taxi on the street after you reach ground level.</p>
+        <p>From <strong>Ebisu Station</strong>, use the West Exit elevator. After leaving the West Gate, turn left for the taxi stand in the West Exit rotary.</p>
+        <p class="warn-inline">Please avoid Ebisu East Exit when carrying luggage. It has no elevator and requires several flights of stairs.</p>
+        <a class="btn btn-map" data-config="EBISU_WEST_TAXI_STAND_MAP_URL" target="_blank" rel="noopener">Open the Ebisu West Exit taxi stand</a>
+      </div>
+    </details>
+
+    <details class="route-card">
+      <summary>
+        <span class="route-title">&#128694; Walk from Hiroo Station</span>
+        <span class="chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="route-body">
+        <h3>Fastest walking option</h3>
+        <p>Use the Tengenji-bashi Gate and Exit&nbsp;1 or&nbsp;2. These exits have stairs only.</p>
+        <p><strong>Walking time: approximately 8&nbsp;minutes.</strong></p>
+        <a class="btn btn-map" data-config="HIROO_FAST_WALK_MAP_URL" target="_blank" rel="noopener">Open the 8-minute walking route in Google&nbsp;Maps</a>
+
+        <h3>Walking option with a station elevator</h3>
+        <p>Use the Nishiazabu Gate and follow signs for the Exit&nbsp;4/5 side, where elevator access is available.</p>
+        <p><strong>Walking time: approximately 12&nbsp;minutes.</strong></p>
+        <a class="btn btn-map" data-config="HIROO_ELEVATOR_WALK_MAP_URL" target="_blank" rel="noopener">Open the elevator-exit walking route in Google&nbsp;Maps</a>
+
+        <p class="warn-inline">Please remember that the building itself has no passenger elevator. The shared entrance is reached by outdoor stairs.</p>
+      </div>
+    </details>
+
+    <details class="route-card">
+      <summary>
+        <span class="route-title">&#128694; Walk from Ebisu Station</span>
+        <span class="chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="route-body">
+        <p>Use the <strong>West Exit elevator</strong>.</p>
+        <p><strong>Walking time: approximately 12&nbsp;minutes.</strong></p>
+        <p class="warn-inline">Please avoid the East Exit. It has no elevator and involves going up stairs and then descending several floors to ground level.</p>
+        <a class="btn btn-map" data-config="EBISU_WEST_WALK_MAP_URL" target="_blank" rel="noopener">Open the route from Ebisu West Exit in Google&nbsp;Maps</a>
+      </div>
+    </details>
+
+    <details class="route-card">
+      <summary>
+        <span class="route-title">&#128661; Take a taxi from Ebisu West Exit</span>
+        <span class="chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="route-body">
+        <p>Use the elevator to the West Exit. After leaving the West Gate, turn left and go to the taxi stand in the West Exit rotary.</p>
+        <p><strong>Show the Japanese directions below to your taxi driver.</strong></p>
+        <div class="taxi-card" lang="ja">
+          <p>「<span id="taxi-jp-text">住所：渋谷区恵比寿2-21-2 &#65297;通なのでこのルートのみ：明治通りを恵比寿方面から天現寺交差点に向かう。左手に交番が見えたらすぐを右折、橋渡ってすぐを左折、間も無く見える1Fに右に金継ぎつぐつぐのあるビル</span>」</p>
+        </div>
+        <button type="button" class="btn btn-copy" id="copy-taxi-btn">Copy the Japanese directions</button>
+        <a class="btn btn-map" data-config="EBISU_WEST_TAXI_STAND_MAP_URL" target="_blank" rel="noopener">Open the Ebisu West Exit taxi stand</a>
+      </div>
+    </details>
+  </section>
+
+  <!-- 4. Shared final approach -->
+  <section aria-labelledby="approach-heading">
+    <h2 id="approach-heading">Finding the building — every route ends here</h2>
+
+    <!-- 4.1 Street View warning -->
+    <div class="card card-notice">
+      <h3><span class="icon" aria-hidden="true">&#9888;&#65039;</span> Important: Google Street View is outdated</h3>
+      <p>Google Street View shows this location before Akikito apt. was built. The map location is correct, but the building shown in Street View is the old building. <strong>Do not look for the old building.</strong> Use the current photographs below to identify Akikito apt.</p>
+    </div>
+
+    <!-- 4.2 Old building photographs -->
+    <div class="old-buildings">
+      <figure class="photo photo-old">
+        <img src="assets/street-view-west-480.webp"
+             srcset="assets/street-view-west-480.webp 480w, assets/street-view-west-960.webp 960w"
+             sizes="(min-width: 720px) 320px, 78vw"
+             width="960" height="543" loading="lazy" decoding="async"
+             alt="Outdated Google Street View from the west showing the former building outlined in red.">
+        <figcaption><span class="tag tag-old">OLD BUILDING</span> Do not look for this building. View from the west.</figcaption>
+      </figure>
+      <figure class="photo photo-old">
+        <img src="assets/street-view-east-480.webp"
+             srcset="assets/street-view-east-480.webp 480w, assets/street-view-east-960.webp 960w"
+             sizes="(min-width: 720px) 320px, 78vw"
+             width="960" height="542" loading="lazy" decoding="async"
+             alt="Outdated Google Street View from the east showing the former building outlined in red.">
+        <figcaption><span class="tag tag-old">OLD BUILDING</span> Do not look for this building. View from the east.</figcaption>
+      </figure>
+    </div>
+
+    <!-- 4.3 Current building -->
+    <figure class="photo photo-hero">
+      <img src="assets/current-building-960.webp"
+           srcset="assets/current-building-480.webp 480w, assets/current-building-960.webp 960w, assets/current-building-1440.webp 1440w"
+           sizes="(min-width: 720px) 680px, 100vw"
+           width="1440" height="954" loading="lazy" decoding="async"
+           alt="Current Akikito apt., a narrow gray concrete building with tall windows and an outdoor stairway.">
+      <figcaption><span class="tag tag-current">CURRENT BUILDING</span> This is Akikito apt.</figcaption>
+    </figure>
+
+    <!-- 4.4 Ground-floor landmark -->
+    <figure class="photo">
+      <img src="assets/ground-floor-960.webp"
+           srcset="assets/ground-floor-480.webp 480w, assets/ground-floor-960.webp 960w, assets/ground-floor-1440.webp 1440w"
+           sizes="(min-width: 720px) 680px, 100vw"
+           width="1440" height="1080" loading="lazy" decoding="async"
+           alt="Tsugu Tsugu Kintsugi Workshop on the ground floor beside the outdoor stairs.">
+      <figcaption>Look for <strong>Tsugu Tsugu Kintsugi Workshop</strong> on the right side of the ground floor. The outdoor stairs are immediately beside it.</figcaption>
+    </figure>
+
+    <!-- 4.5 Outdoor stairs -->
+    <figure class="photo">
+      <img src="assets/outdoor-stairs-960.webp"
+           srcset="assets/outdoor-stairs-480.webp 480w, assets/outdoor-stairs-960.webp 960w"
+           sizes="(min-width: 720px) 560px, 92vw"
+           width="960" height="1280" loading="lazy" decoding="async"
+           alt="Outdoor concrete stairs next to the Akikito apt. directory sign.">
+      <figcaption>Go up these outdoor stairs to the shared building entrance on the 3rd floor.</figcaption>
+    </figure>
+    <p class="note-center">All guests use the shared building entrance on the 3rd floor.</p>
+
+    <!-- 4.6 Third-floor building entrance -->
+    <figure class="photo">
+      <img src="assets/third-floor-entrance-960.webp"
+           srcset="assets/third-floor-entrance-480.webp 480w, assets/third-floor-entrance-960.webp 960w, assets/third-floor-entrance-1440.webp 1440w"
+           sizes="(min-width: 720px) 680px, 100vw"
+           width="1440" height="1154" loading="lazy" decoding="async"
+           alt="Black building entrance door at the top of the outdoor stairs on the 3rd floor, with a close-up of the entrance keypad mounted on the concrete wall to the left of the door.">
+      <figcaption>You have reached the shared building entrance on the 3rd floor. All guests use this entrance.</figcaption>
+    </figure>
+    <p class="note-center">The entrance keypad is on the concrete wall to the <strong>left of the door</strong> (shown enlarged in the photo). Press the buttons in the order of the passcode sent to you through Airbnb Messenger.</p>
+
+    <div class="card card-arrived">
+      <h3>&#127881; You have arrived</h3>
+      <p>Please stop here and open your latest Airbnb message for the entrance passcode and the directions to your reserved room.</p>
+      <p class="privacy-note">Your entrance passcode and the directions from the 3rd-floor building entrance to your reserved room will be sent privately through Airbnb Messenger.</p>
+    </div>
+  </section>
+
+  <!-- 5. Early arrival / luggage storage -->
+  <section class="card" aria-labelledby="storage-heading">
+    <h2 id="storage-heading">Arriving before 4:00&nbsp;PM or leaving luggage after checkout?</h2>
+    <p>A luggage storage room is available until check-in. You may also leave your luggage there after checkout while waiting for your flight.</p>
+    <p>Please contact the host through Airbnb Messenger for access instructions. After receiving confirmation from the host, use the luggage storage room at the back right of the ground floor.</p>
+    <figure class="photo">
+      <img src="assets/storage-passage-960.webp"
+           srcset="assets/storage-passage-480.webp 480w, assets/storage-passage-960.webp 960w"
+           sizes="(min-width: 720px) 620px, 100vw"
+           width="960" height="737" loading="lazy" decoding="async"
+           alt="Ground-floor passage leading to the luggage storage room at the back of the building.">
+      <figcaption>The passage leading to the luggage storage room at the back right of the ground floor.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 6. Help with heavy luggage -->
+  <section class="card" aria-labelledby="lift-heading">
+    <h2 id="lift-heading">Would you like help getting heavy luggage upstairs?</h2>
+    <p>If your luggage is heavy and you would prefer not to carry it upstairs, please send your approximate arrival time in advance through Airbnb Messenger.</p>
+    <p>When you arrive, follow the host's instructions and place your luggage on the cargo platform. Then message the host through Airbnb Messenger and wait for assistance. The host will operate the lift.</p>
+    <div class="card card-danger-inline">
+      <p><strong>&#9888;&#65039; The cargo lift is for luggage only.</strong> Never ride on it, remove its safety barriers without instructions, or operate it yourself.</p>
+    </div>
+    <figure class="photo">
+      <img src="assets/cargo-lift-960.webp"
+           srcset="assets/cargo-lift-480.webp 480w, assets/cargo-lift-960.webp 960w"
+           sizes="(min-width: 720px) 620px, 100vw"
+           width="960" height="513" loading="lazy" decoding="async"
+           alt="Cargo platform beside the building, reached through the passage next to the outdoor stairs.">
+      <figcaption>The luggage-only cargo platform is reached through the passage beside the outdoor stairs.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 7. No-smoking warning -->
+  <section class="no-smoking" aria-labelledby="nosmoking-heading">
+    <h2 id="nosmoking-heading">&#128685; Akikito apt. is in a strictly no-smoking area</h2>
+    <p>Do not smoke beneath or directly outside the building, or anywhere on the surrounding streets. This includes heated tobacco products. Local residents may report street smoking to the police, and local enforcement may respond. Please do not smoke anywhere in this area.</p>
+    <figure class="photo">
+      <img src="assets/no-smoking-960.webp"
+           srcset="assets/no-smoking-480.webp 480w, assets/no-smoking-960.webp 960w"
+           sizes="(min-width: 720px) 420px, 80vw"
+           width="960" height="1280" loading="lazy" decoding="async"
+           alt="Shibuya City no-smoking sign stating that street smoking is prohibited and violators may be fined 2,000 yen.">
+      <figcaption>Street smoking is prohibited in this area. The posted Shibuya City sign states that violators may be fined &yen;2,000.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 8. Final reminder -->
+  <section class="card card-final" aria-labelledby="final-heading">
+    <h2 id="final-heading" class="visually-hidden">Security reminder</h2>
+    <p>Entrance passcodes, room passcodes, and directions beyond the 3rd-floor building entrance are provided only through Airbnb Messenger. Please do not share them with anyone.</p>
+  </section>
+
+</main>
+
+<footer class="page-footer">
+  <p>Akikito apt. &middot; We look forward to welcoming you.</p>
+</footer>
+
+</body>
+</html>
